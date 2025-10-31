@@ -1,0 +1,7 @@
+{
+  "name": "California Tenant Discovery Assistant",
+  "description": "An AI-powered assistant to help California tenants navigate the legal discovery process. Draft and respond to discovery requests, analyze case documents, and generate court-ready paperwork with guidance from Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
